@@ -1,7 +1,7 @@
 {
-  "name": "law-case-video",
-  "version": "1.0.0",
-  "description": "My Remotion video",
+  "name": "law-case-video-studio",
+  "version": "2.0.0",
+  "description": "Data-driven Remotion studio for criminal-law case lecture videos: TTS-driven sync, motion system, classroom script DOCX",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -10,9 +10,14 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.541",
+    "@remotion/gif": "^4.0.541",
+    "@remotion/noise": "^4.0.541",
+    "@remotion/shapes": "^4.0.541",
+    "@remotion/transitions": "^4.0.541",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.541"
+    "remotion": "4.0.541",
+    "remotion-animated": "^2.2.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.541",
@@ -26,7 +31,9 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render CaseAnalysis out/case-demo.mp4 --concurrency=10"
   },
   "allowScripts": {
     "esbuild": false

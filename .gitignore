@@ -2,6 +2,13 @@ node_modules
 dist
 .DS_Store
 .env
+.env.*
 
-# Ignore the output video from Git but not videos you import into src/.
+# 渲染产物与临时实验
 out
+
+# 个人 / 版权 / 生成素材（运行前自行放入，见 public/ASSETS.md）
+public/avatar.jpg
+public/lulu.gif
+public/vo/
+public/bgm/*.ogg
