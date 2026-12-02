@@ -28,7 +28,7 @@ npm install
 #    public/vo/*.wav          配音（gen-vo-server.mjs 生成）
 
 # 2) 生成配音（BreezeTTS server，端口 8177）
-node scripts/gen-vo-server.mjs --only s01,s10,s13 --seed 11
+node scripts/gen-vo-server.mjs --only s02 --seed 11   # 按需重录某一幕
 node scripts/gen-vo.mjs --no-synth
 
 # 3) 预览 / 类型检查
